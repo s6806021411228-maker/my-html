@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>แนะนำตัวเอง - Resume</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f6fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #ddd;
+            padding: 20px 40px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        header h1 {
+            font-size: 24px;
+            color: #003366;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #003366;
+            font-weight: 500;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #003366;
+            color: #fff;
+        }
+
+        section {
+            padding: 100px 40px 60px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        #intro {
+            display: flex;
+            background-color: hsl(208, 94%, 73%);
+            /* สีฟ้าอ่อน ใส่สีที่ชอบได้เลย */
+            align-items: center;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 40px;
+            margin-top: 100px;
+        }
+
+
+        #intro img {
+            width: 280px;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-right: 40px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .info h2 {
+            font-size: 28px;
+            color: #003366;
+            margin-bottom: 15px;
+        }
+
+        .info p {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        h2.section-title {
+            font-size: 26px;
+            color: #003366;
+            margin-bottom: 30px;
+            text-align: center; 
+            border-bottom: 2px solid #ccc;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .timeline {
+            border-left: 3px solid #003366;
+            padding-left: 30px;
+            position: relative;
+            margin-top: 20px;
+        }
+
+        .timeline-entry {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .timeline-entry::before {
+            content: "";
+            position: absolute;
+            left: -12px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            background: #003366;
+            border-radius: 50%;
+        }
+
+        .timeline-entry h3 {
+            margin: 0;
+            font-size: 20px;
+            color: #003366;
+        }
+
+        .timeline-entry span {
+            font-weight: bold;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #003366;
+            color: #fff;
+        }
+
+        footer a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        @media (max-width: 768px) {
+            #intro {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            #intro img {
+                margin: 0 0 20px 0;
+                width: 100%;
+                height: auto;
+            }
+
+            nav {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Benjarong Suphasong</h1>
+        <nav>
+            <a href="#intro">ข้อมูลส่วนตัว</a>
+            <a href="#aboutme">เกี่ยวกับฉัน</a>
+            <a href="#education">การศึกษา</a>
+            <a href="#experience">ประสบการณ์</a>
+            <a href="#contact">ติดต่อ</a>
+        </nav>
+    </header>
+
+    <!-- Profile Section -->
+    <section id="intro">
+        <img src="01.jpg" alt="รูปโปรไฟล์">
+        <div class="info">
+            <h2>นางสาวเบญจรงค์ ศุภทรง</h2>
+            <p><strong>วันเกิด:</strong> 18 ตุลาคม 2547</p>
+            <p><strong>ที่อยู่:</strong> 85/2 ม.2 ต.สวนพริก อ.พระนครศรีอยุธยา จ.พระนครศรีอยุธยา</p>
+            <p><strong>เบอร์ติดต่อ:</strong> 062-739-2277</p>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="aboutme">
+        <h2 class="section-title">เกี่ยวกับฉัน</h2>
+        <div class="info">
+            <p>ฉันเป็นนักศึกษามหาวิทยาลัยพระจอมเกล้าพระนครเหนือ (วิทยาเขตปราจีนบุรี)</p>
+            <p>สนใจด้านการพัฒนาเว็บไซต์ และเรียนรู้เทคโนโลยีใหม่ ๆ</p>
+            <p><strong>ทักษะ:</strong> HTML, CSS, JavaScript</p>
+            <p><strong>งานอดิเรก:</strong> วาดรูป, ถักไหมพรม, เล่นเซิร์ฟสเก็ต, อ่านการ์ตูน</p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2 class="section-title">การศึกษา</h2>
+        <div class="timeline">
+            <div class="timeline-entry">
+                <h3>2566 - ปัจจุบัน<br><span>ม.เทคโนโลยีพระจอมเกล้าพระนครเหนือ</span></h3>
+                <p>สาขาเทคโนโลยีสารสนเทศ (ปราจีนบุรี)</p>
+            </div>
+            <div class="timeline-entry">
+                <h3>2563 - 2565<br><span>วิทยาลัยเทคนิคพระนครศรีอยุธยา</span></h3>
+                <p>แผนกเทคโนโลยีสารสนเทศ</p>
+            </div>
+            <div class="timeline-entry">
+                <h3>2562 - 2557<br><span>วิทยาลัยเทคนิคพระนครศรีอยุธยา</span></h3>
+                <p>แผนกเทคโนโลยีสารสนเทศ</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <h2 class="section-title">ประสบการณ์</h2>
+        <div class="timeline">
+            <div class="timeline-entry">
+                <h3>2565 <br><span>Chokun network</span></h3>
+                <p>ฝึกงานด้าน network เดินสายไฟเบอร์ เข้าหัวแลน เดินสานอินเทอร์เน็ต</p>
+            </div>
+            <div class="timeline-entry">
+                <h3>2566<br><span>Project</span></h3>
+                <p>ออกแบบหน้าเว็บไซต์ร้านขายหนังสือออนไลน์</p>
+            </div>
+            <div class="timeline-entry">
+                <h3>2566<br><span>Project</span></h3>
+                <p>ทัอุปกรณ์ป้องกันการขโมย</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">ติดต่อฉัน</h2>
+        <p style="text-align: center;">อีเมล:
+            <a href="mailto:jamghima14124869@gmail.com">jamghima14124869@gmail.com</a>
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>เชื่อมต่อกับฉัน</p>
+        <a href="#">LinkedIn</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+    </footer>
+
+</body>
+
+</html>
